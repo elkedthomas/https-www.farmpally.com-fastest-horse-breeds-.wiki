@@ -1,0 +1,25 @@
+Nowadays, there exist a broad range of horses distinguished by the builds of theirs, speed, nature along with numerous other features. The top ten breeds of these wildlife are:
+
+1. Arabian horse: Originally bred in Middle East, this particular breed of horses has capabilities which can conveniently be distinguished. With a dish facial skin, arched neck, wide and large eyes, curved ears, higher carried broad forehead and tail, one can simply identify horses of this particular breed. Regarded as to be among the oldest breed worldwide, Arabian horses are very flexible and are famous for the competitive spirit of theirs and alertness. With the aid of the strong bone structure of theirs, agility and quickness, these horse sorts are best known for the participation of theirs in endurance riding along with other equestrian activities. Arabian horses could be present in several places apart from Middle East like Australia, the United Kingdom, continental Europe and Canada, the United States and South America.
+
+2. Quarter Horse: Known for the versatility of its, Quarter horses are among the earliest recognized breeds in America. With a stocky build as well as short height, tough attitude, broad chest, these horses are identified to succeed in every discipline from equestrian pursuits to difficult trekking or even turning into a helping hands on ranch. High spirited but obedient, the horses of this particular breed are best partners & performers.
+
+3. Paint Horse: With the unique combination of theirs of styles on the coats of theirs, this particular breed of horses is famous for the athletic abilities of theirs, happy attitude and intelligence. They've a particular body type with a stocky build, wide chest and also well muscled hindquarters which enable them to do different tasks as ranch work, riding, racing, rodeo so on. Their coat patterns usually show a mix of dark and white colors. They're primarily of 3 types: Tobiano, Tovero and Overo.
+
+4. Miniature Horse: Horses of this particular breed, because the title suggests, have a level typically somewhat less than thirty four to thirty eight inches. With different patterns of colors and coat and welcoming behavior, these horses are usually kept as pets. Nevertheless, regardless of their size is, this particular breed has all of the organic horse behavior and are usually trained for several competitive activities including horse shows. With typical life span of twenty five to thirty five years, miniature horses are very durable than their taller alternatives.
+
+5. Thoroughbred Horse: The breed most widely known for racing as well as jumping was primary produced in England. With the slim body structure of theirs, broad chest, fine boned legs with short backs and small hooves, the horses of this particular breed can readily take easy and long strides. These high spirited styles recognized for the agility of theirs and speed can be found in millions today.
+
+6. Appaloosa Horse: Colorful jacket patterns, striped hooves and mottled skin are the standard functions that help you to differentiate horses of this particular breed from others. Originated in America, it's among its most favored breeds. Although famous because of its western riding disciplines, its versatility enables it to stand for other equestrian activities.
+
+7. Morgan Horse: Morgan is a refined breed with a distinctively small body, agility along with great power along with powerful legs. With such characteristics, the horses of this particular breed are famous for the versatility of theirs and do different tasks of Western and english disciplines. Known to be simple keepers, they usually have bay, black or maybe chestnut as their coat styles.
+
+8. Tennessee Walking Horse: Horses of this particular breed are recognized for the sleek of theirs plus willing attitude and distinct gait. Originated in the Southern United States, Tennessee Walking Horses are common as each show horses in addition to trail traveling in both Western and english discipline. Because of their calm disposition, straight head and long neck, this breed has 2 categories namely flat performance and shod distinguished by the leg action of theirs.
+
+9. Welsh Pony and Cob: This horse breed displays unique functions of each pony and cob sorts. With incredible intelligence and endurance along with properly refined bone system, these horses are well developed for several equestrian competitive things for example trekking, pleasure riding, trail riding, jumping and showing and others.
+
+10. Andalusia Horse: Strongly constructed stature, compact body and also thick and long tail and mane, this particular breed is very stylish and known for the athletic ability of theirs and great stamina. Usually found with gray coat color, these horses are extremely desired by the breeders.
+
+This's just the general info on the top ten breeds of horses. Each individual has their very own ideal breed of horse, which might cause you to the favorite of yours.
+
+Find More Information: [https://www.farmpally.com/fastest-horse-breeds/](https://www.farmpally.com/fastest-horse-breeds/)
